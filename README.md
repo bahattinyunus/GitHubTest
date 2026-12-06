@@ -61,3 +61,7 @@ pytest -q
 Notlar:
 - Her alıştırma `exercises/NN-name/` içinde yer alır. Öğrenciler genellikle `answer.txt` gibi istenen dosyayı oluşturup içerisine isteneni yazarlar.
 - Testler `tests/` klasöründe toplanmıştır; hata mesajları test çıkışında açıklayıcı olacak şekilde tasarlanmıştır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
